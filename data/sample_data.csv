@@ -1,0 +1,7 @@
+sample_id,method,size_um,count
+1,LO,2.5,100
+1,LO,5.0,50
+1,LO,10.0,10
+1,MFI,2.5,95
+1,MFI,5.0,48
+1,MFI,10.0,12
